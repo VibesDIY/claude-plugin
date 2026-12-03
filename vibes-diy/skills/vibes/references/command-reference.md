@@ -121,7 +121,6 @@ where <subcommand> can be one of:
 - look - Read or change an existing vibe's look: its colour theme, its look package (Pouf, Brute, …), and its layout archetype and flourishes
 - anon-write - Read or set whether signed-out visitors' writes from their browser reach the server (owner, or a developer they delegated); writes the app's own backend.js makes need only access.js's `allowAnonymous`. `on` admits them wherever access.js allows it; `off` keeps them on the visitor's device. No argument reads. Until you set it, an open app follows a literal `allowAnonymous: true` in the access.js each production push releases, and push prints a line when that changes it.
 - auto-enhance - Read or set Allow auto-enhance: whether Vibes DIY may push routine fixes and upgrades to your live app (owner only). `on` welcomes them, and those releases show in your chat as “Automatically enhanced by Vibes DIY”; `off` stops routine upgrades, and we may still make changes to keep the app safe and working. No argument reads. Default is on.
-- text-default - Read or set whether a text to the Vibes number that starts with @<handle> opens this vibe (owner only; one per handle, a live vibe only). `on` makes it the handle's text default, `off` clears it. @handle/slug opens any live vibe of the handle either way. No argument reads.
 - call - Call one of a vibe's own backend.js routes (/path) or tools (a tool name, with --input) as you, signed in — the same call the app's own buttons make. A tool its maker marked to ask about first runs only after you answer y at the terminal. Prints the answer; exits 1 on a non-2xx answer or a tool that did not answer ok.
 - tools - List the tools a vibe's backend.js offers you, signed in: each one's name, what it does and the input it takes. Run one with `app call <vibe> <tool>`.
 
@@ -400,27 +399,6 @@ FLAGS:
 ARGUMENTS:
   [vibe]   - App slug or handle/app-slug (e.g. jchris/guestbook) [optional]
   [on|off] - on = allow auto-enhance, off = no routine upgrades. Omit to read. [optional]
-```
-
-### `vibes-diy app text-default`
-
-```text
-vibes-diy CLI app text-default
-> Read or set whether a text to the Vibes number that starts with @<handle> opens this vibe (owner only; one per handle, a live vibe only). `on` makes it the handle's text default, `off` clears it. @handle/slug opens any live vibe of the handle either way. No argument reads.
-
-OPTIONS:
-  --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
-  --vibe <str>        - Vibe identifier as handle/app-slug [default: ]
-  --handle <str>      - Act as this bound handle for this call only (leaves your default handle unchanged) [default: ]
-
-FLAGS:
-  --json, -j - selects json output format [optional]
-  --text, -t - select text output format [default: true]
-  --help, -h - show help [optional]
-
-ARGUMENTS:
-  [vibe]   - App slug or handle/app-slug (e.g. jchris/week-postcard) [optional]
-  [on|off] - on = this vibe answers @handle texts, off = it doesn't. Omit to read. [optional]
 ```
 
 ### `vibes-diy app call`
