@@ -522,7 +522,7 @@ OPTIONS:
   --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
   --vibe <str>        - Vibe identifier as handle/app-slug. Scripts and agents always pass handle/app-slug; a bare app-slug resolves through your default handle and is for interactive use only. [default: ]
   --handle <str>      - Act as this bound handle for this call only (leaves your default handle unchanged). Scripts and agents pass this or handle/app-slug on every call. [default: ]
-  --turn <str>        - With --response: select a specific turn by promptId (default: newest) [optional]
+  --turn <str>        - With --response: select a specific turn by promptId (default: newest). In an agent-dispatched build the newest turn is the agent's; the build is the first-build or edit-build turn, which the output names [optional]
 
 FLAGS:
   --json, -j     - selects json output format [optional]
@@ -530,7 +530,7 @@ FLAGS:
   --response, -r - Show the model's reply, block-faithfully reconstructed from stored block events, instead of the user prompt [optional]
   --raw          - With --response: byte-faithful raw model text captured upstream of the parser (preserves consumed labels & blank lines; new generations only) [optional]
   --files        - With --response: the resolved path→content map (via the generate/edit resolver) [optional]
-  --jsonl        - With --response: the raw block events, one JSON object per line [optional]
+  --jsonl        - With --response: the raw block events, one JSON object per line, after a leading line naming the turn (type vibes-diy.cli.codegen-log.turn: its step, model and the build turn) [optional]
   --user         - With --response: also print the user prompt(s) so the full transcript reads top-down [optional]
   --help, -h     - show help [optional]
 
@@ -1336,13 +1336,14 @@ OPTIONS:
   --members <str>     - The chat's linked members by handle, comma separated, for your own list of group chats. [default: ]
 
 FLAGS:
-  --json, -j  - selects json output format [optional]
-  --text, -t  - select text output format [default: true]
-  --guest     - Bridge accounts only: run the chat on its own guest credits instead of paying for it. [optional]
-  --asker     - You sent the message this pays for, so the group may act as you inside other people's vibes for it. Leave off for a wake. [optional]
-  --sponsored - Bridge accounts only: a member who hasn't linked asked in a sponsored chat, so the turn runs on the sponsor's credits. [optional]
-  --wake      - With --sponsored: a group's woken turn, not a member's message, so no member turn is noted. [optional]
-  --help, -h  - show help [optional]
+  --json, -j    - selects json output format [optional]
+  --text, -t    - select text output format [default: true]
+  --guest       - Bridge accounts only: run the chat on its own guest credits instead of paying for it. [optional]
+  --asker       - You sent the message this pays for, so the group may act as you inside other people's vibes for it. Leave off for a wake. [optional]
+  --member-turn - Without --asker: your own message rides a turn beside other members' words, so it counts as your turn while the group acts as nobody. [optional]
+  --sponsored   - Bridge accounts only: a member who hasn't linked asked in a sponsored chat, so the turn runs on the sponsor's credits. [optional]
+  --wake        - With --sponsored: a group's woken turn, not a member's message, so no member turn is noted. [optional]
+  --help, -h    - show help [optional]
 ```
 
 ### `vibes-diy phone-link group-roster`
