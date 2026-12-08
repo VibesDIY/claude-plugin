@@ -1031,6 +1031,7 @@ where <subcommand> can be one of:
 - resume-publishing - Turn publishing back on, with --reason
 - status - The publishing switch, active suspensions and the open report count
 - flags - List the prompt and code checker's flags, newest first (open by default; --status allowed or error for records, --summary for counts)
+- blocks - List person-to-person blocks, newest first (who blocked whom, and when)
 - triage - Triage an auto flag: --flag <id> --as false_alarm|escalated|resolved --reason <note>
 
 For more help, try running `vibes-diy CLI moderation <subcommand> --help`
@@ -1216,6 +1217,31 @@ FLAGS:
 ```text
 vibes-diy CLI moderation flags
 > List the prompt and code checker's flags, newest first (open by default; --status allowed or error for records, --summary for counts)
+
+OPTIONS:
+  --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
+  --reason <str>      - Why (required for every change; recorded in the audit log) [default: ]
+  --report <str>      - Report id (resolve) [default: ]
+  --user <str>        - Account userId (suspend / unsuspend) [default: ]
+  --handle <str>      - Account handle, instead of --user [default: ]
+  --status <str>      - Reports to list: open (default), resolved or all [default: ]
+  --limit <str>       - How many reports to list, newest first (default 50, up to 500) [default: ]
+  --flag <str>        - Auto flag id (triage) [default: ]
+  --as <str>          - Triage verdict: false_alarm, escalated or resolved [default: ]
+  --since <str>       - Auto flags --summary: window start, ISO 8601 (default the last 24 hours) [default: ]
+
+FLAGS:
+  --json, -j - selects json output format [optional]
+  --text, -t - select text output format [default: true]
+  --summary  - Auto flags: count every decision by status, category and kind instead of listing [optional]
+  --help, -h - show help [optional]
+```
+
+### `vibes-diy moderation blocks`
+
+```text
+vibes-diy CLI moderation blocks
+> List person-to-person blocks, newest first (who blocked whom, and when)
 
 OPTIONS:
   --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
