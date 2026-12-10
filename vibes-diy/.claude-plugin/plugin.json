@@ -2,7 +2,7 @@
   "name": "vibes-diy",
   "displayName": "Vibes DIY",
   "description": "One prompt to a deployed, shareable React mini-app — hosting, database, multi-user sync, and in-app AI included.",
-  "version": "0.1.814",
+  "version": "0.1.815",
   "author": {
     "name": "VibesDIY",
     "email": "marcus@vibes.diy"
@@ -10,7 +10,7 @@
   "homepage": "https://vibes.diy",
   "repository": "https://github.com/VibesDIY/claude-plugin",
   "metadata": {
-    "generatedFrom": "a864c1622dd5bf998f88f37372a68983c0a2d87f",
-    "cliVersion": "14.3.529"
+    "generatedFrom": "69ac945001d4a1b5a5d38c5bff97eacbfa13c261",
+    "cliVersion": "14.3.530"
   }
 }
