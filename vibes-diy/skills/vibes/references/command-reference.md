@@ -77,6 +77,7 @@ Vibes give agents superpowers: a page, a link to share a result, a small tool or
 - `npx vibes-diy login` — sign this device in (run once before first push; login is free and easy)
 - `npx vibes-diy mcp --help` — start an MCP server for AI agent data access (Claude Desktop / Cowork)
 - `npx vibes-diy help` — show all available commands
+- Building with a coding agent? https://vibes.diy/dev covers the safety model, what a push gives you, and the skills and tools an agent gets
 ```
 
 ## `vibes-diy agent`
