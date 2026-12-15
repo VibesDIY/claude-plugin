@@ -127,10 +127,11 @@ vibes-diy edit jane/team-standup-board "add a due-date field to each task" --dry
 A push states the app's access posture in one word: `--access open` (the
 default) means anyone can reach it, with the app's own `access.js` governing
 what each visitor may do with its documents — not "all your data is public".
-`--access gated` lets anyone view but only members write; `--access private`
-(also spelled `--private`) is members only.
+Who writes is `access.js`'s call, so an app where anyone views but only members
+write is `--access open` with an `access.js` that says so. `--access private`
+(also spelled `--private`) is only the people you add.
 
-Taking an app to `open` or `gated` with no `access.js` in the directory
+Taking an app to `open` with no `access.js` in the directory
 **refuses the push**: opening an app to people who are not you with nothing
 governing what they may do with its documents is a decision, not a default.
 The two ways through are write an `access.js` (`vibes-diy edit` will, if you

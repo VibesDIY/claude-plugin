@@ -147,10 +147,11 @@ truth). Report the URL AND enumerate what graduated: what now saves, what is
 shared vs private, what requires sign-in.
 
 A push defaults to `--access open`: anyone can reach the app, and its own
-`access.js` governs what visitors may do with its documents. For a
-sign-in-gated app use `--access gated` (anyone views, members write); for a
-private one `--access private`, and tell the user what changes — visitors then
-need access instead of just the link. Going `open`/`gated` from a directory
+`access.js` governs what visitors may do with its documents. For an app where
+anyone views but only members write, stay `--access open` and let `access.js`
+say who writes; for a private one `--access private` (only the people you add),
+and tell the user what changes — visitors then need access instead of just the
+link. Going `open` from a directory
 with no `access.js` refuses the push — write those rules first, or pass
 `--no-access-fn` to publish ungoverned. (That refusal belongs to `push`.
 `generate` pushes nothing: its build is released live and private by the
