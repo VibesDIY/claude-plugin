@@ -27,6 +27,7 @@ where <subcommand> can be one of:
 - recommend - Manage a vibe's recommended-apps chips (owner-only; the picks shown on its vibe card)
 - retention - Audition lifecycle mail: preview one retention step in a real inbox, and reset its claim to preview it again
 - moderation - Platform-admin moderation: vibe reports, auto flags, account suspension and the stop-publishing switch
+- curate - Platform-admin home gallery picks: list the curated feed, approve or skip vibes
 - phone-link - Link a phone to an account so texting Vibes reaches that person's agent (redeem is for the iMessage bridge)
 - developer - Delegate code push/edit/publish/codegen on a vibe to another account (owner-only; you keep revoke, unpublish/delete, and ownership)
 - doctor - Read-only status: CLI version, device key and certificate, keybag path, API URL, proxy decision, and WebSocket handshake. Use --proxy <url|direct> or VIBES_PROXY to override the proxy.
@@ -1286,6 +1287,73 @@ FLAGS:
   --text, -t - select text output format [default: true]
   --summary  - Auto flags: count every decision by status, category and kind instead of listing [optional]
   --help, -h - show help [optional]
+```
+
+## `vibes-diy curate`
+
+```text
+vibes-diy CLI curate <subcommand>
+> Platform-admin home gallery picks: list the curated feed, approve or skip vibes
+
+where <subcommand> can be one of:
+
+- list - The curated feed, newest approval first (the home page shows the first four after dropping hero-strip apps and picks without a screenshot)
+- approve - Approve vibes for the home gallery, in the order given: the LAST one named leads (a,b,c,d puts d first)
+- skip - Take vibes out of the home gallery (reversible: approve them again)
+
+For more help, try running `vibes-diy CLI curate <subcommand> --help`
+```
+
+### `vibes-diy curate list`
+
+```text
+vibes-diy CLI curate list
+> The curated feed, newest approval first (the home page shows the first four after dropping hero-strip apps and picks without a screenshot)
+
+OPTIONS:
+  --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
+  --limit <str>       - How many picks to list (default 20, up to 100) [default: ]
+
+FLAGS:
+  --json, -j - selects json output format [optional]
+  --text, -t - select text output format [default: true]
+  --help, -h - show help [optional]
+```
+
+### `vibes-diy curate approve`
+
+```text
+vibes-diy CLI curate approve
+> Approve vibes for the home gallery, in the order given: the LAST one named leads (a,b,c,d puts d first)
+
+OPTIONS:
+  --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
+
+FLAGS:
+  --json, -j - selects json output format [optional]
+  --text, -t - select text output format [default: true]
+  --help, -h - show help [optional]
+
+ARGUMENTS:
+  <vibes> - Comma-separated handle/app-slug list
+```
+
+### `vibes-diy curate skip`
+
+```text
+vibes-diy CLI curate skip
+> Take vibes out of the home gallery (reversible: approve them again)
+
+OPTIONS:
+  --api-url, -u <str> - set the api url [default: https://vibes.diy/api?.stable-entry.=cli]
+
+FLAGS:
+  --json, -j - selects json output format [optional]
+  --text, -t - select text output format [default: true]
+  --help, -h - show help [optional]
+
+ARGUMENTS:
+  <vibes> - Comma-separated handle/app-slug list
 ```
 
 ## `vibes-diy phone-link`
