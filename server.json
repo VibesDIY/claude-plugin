@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "diy.vibes/mcp",
+  "title": "Vibes DIY",
+  "description": "Build Vibes DIY web apps and read or write their data, signed in as you.",
+  "version": "1.0.1",
+  "websiteUrl": "https://good.vibes.diy/docs/claude-connector",
+  "repository": {
+    "url": "https://github.com/VibesDIY/claude-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://vibes.diy/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://vibes.diy/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vibes.diy/mcp"
+    }
+  ]
+}

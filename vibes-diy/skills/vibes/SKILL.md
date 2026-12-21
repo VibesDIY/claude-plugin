@@ -21,6 +21,12 @@ description: >
 
 # Vibes DIY
 
+Vibes DIY is an agent that coordinates group plans and builds shared apps,
+acting securely on behalf of whoever asks. With this skill your coding agent
+makes one from a sentence, like a sign-up sheet for Saturday's potluck, and
+hands back a link the whole group can tap. See what people make and start your
+own: https://vibes.diy/?utm_source=skills-sh&utm_medium=listing&utm_campaign=ft-list-skills-sh
+
 ## What Vibes DIY is
 
 Vibes DIY turns one prompt into a deployed, shareable React mini-app: you
