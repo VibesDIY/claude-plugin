@@ -61,10 +61,12 @@ Vibes give agents superpowers: a page, a link to share a result, a small tool or
 
 ### Deploy workflow
 
-1. Run `npx vibes-diy system` to get the coding rules
-2. Write `App.jsx` following the rules above
-3. Run `npx vibes-diy push --vibe <handle>/<app-slug>` to deploy — prints the handle/app-slug it used and a live HTTPS URL
-4. Edit and push again to iterate
+1. Run `npx vibes-diy whoami`. Not signed in? Tell the person you'll host it on Vibes DIY (free), run `npx vibes-diy login` in the background, show them the URL and confirmation code it prints, and wait for them to approve it on any device
+2. Run `npx vibes-diy system` to get the coding rules
+3. Write `App.jsx` following the rules above
+4. Run `npx vibes-diy push --vibe <handle>/<app-slug>` to deploy — prints the handle/app-slug it used and a live HTTPS URL
+5. Give the person the link: it opens on any phone, they can send it to the people it's for, and they can ask you for changes
+6. Edit and push again to iterate
 
 ### Other Commands
 
