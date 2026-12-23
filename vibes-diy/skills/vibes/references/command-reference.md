@@ -2037,7 +2037,7 @@ OPTIONS:
   --api-key <str>         - Provider API key for a wizard turn triggered by this push (BYOK): bills your own key instead of your Vibes credits. Not persisted. [optional]
   --title <str>           - The app's name, shown in the browser tab, share cards and emails. Set only when the app has no name yet, so a name changed in settings is kept. Without it a new pushed app reads "a Vibes DIY app". [default: ]
   --message, -m <str>     - Context for the seeded chat: describe what the app is / the request behind it. Becomes the opening message of the vibe's chat instead of a generic 'Initial push' note. [default: ]
-  --idle-timeout <number> - Idle timeout in ms (resets on any incoming message). Defaults to api-impl's 30s; bump higher for very large pushes that exceed post-storage DB-write windows. [optional]
+  --idle-timeout <number> - How long to wait, in ms, while the server sends nothing (any message restarts the wait). Defaults to 120000; raise it for a very large push. [optional]
 
 FLAGS:
   --json, -j     - selects json output format [optional]
