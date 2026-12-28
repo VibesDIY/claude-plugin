@@ -1,16 +1,23 @@
 {
   "name": "vibes-diy",
   "displayName": "Vibes DIY",
-  "description": "One prompt to a deployed, shareable React mini-app — hosting, database, multi-user sync, and in-app AI included.",
-  "version": "0.1.915",
+  "description": "Agent that coordinates group plans and builds shared apps, acting securely on behalf of whoever asks.",
+  "version": "0.1.916",
   "author": {
     "name": "VibesDIY",
-    "email": "marcus@vibes.diy"
+    "email": "help@vibes.diy"
   },
-  "homepage": "https://vibes.diy",
+  "homepage": "https://vibes.diy/?utm_source=plugin-manifest-crawl&utm_medium=listing&utm_campaign=ft-list-plugin-manifest-crawl",
+  "keywords": [
+    "group chat",
+    "planning",
+    "shared apps",
+    "agent",
+    "app builder"
+  ],
   "repository": "https://github.com/VibesDIY/claude-plugin",
   "metadata": {
-    "generatedFrom": "3bb285042fc141ae3d88764aceff09dd25ac93d4",
+    "generatedFrom": "953d0013a870f5247ae9e823fd05b879a726358a",
     "cliVersion": "14.3.626"
   }
 }

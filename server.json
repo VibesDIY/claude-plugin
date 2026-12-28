@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "diy.vibes/mcp",
   "title": "Vibes DIY",
-  "description": "Build Vibes DIY web apps and read or write their data, signed in as you.",
-  "version": "1.0.1",
-  "websiteUrl": "https://good.vibes.diy/docs/claude-connector",
+  "description": "Agent that coordinates group plans and builds shared apps, acting securely on behalf of whoever asks",
+  "version": "1.0.2",
+  "websiteUrl": "https://good.vibes.diy/docs/claude-connector?utm_source=mcp-registry-manifest&utm_medium=listing&utm_campaign=ft-list-mcp-registry-manifest",
   "repository": {
     "url": "https://github.com/VibesDIY/claude-plugin",
     "source": "github"

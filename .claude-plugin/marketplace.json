@@ -2,14 +2,22 @@
   "name": "vibes-diy",
   "owner": {
     "name": "VibesDIY",
-    "email": "marcus@vibes.diy"
+    "email": "help@vibes.diy"
   },
   "plugins": [
     {
       "name": "vibes-diy",
       "source": "./vibes-diy",
-      "description": "One prompt to a deployed, shareable React mini-app — hosting, database, multi-user sync, and in-app AI included.",
-      "version": "0.1.915"
+      "description": "Agent that coordinates group plans and builds shared apps, acting securely on behalf of whoever asks.",
+      "version": "0.1.916",
+      "homepage": "https://vibes.diy/?utm_source=plugin-manifest-crawl&utm_medium=listing&utm_campaign=ft-list-plugin-manifest-crawl",
+      "keywords": [
+        "group chat",
+        "planning",
+        "shared apps",
+        "agent",
+        "app builder"
+      ]
     }
   ]
 }
