@@ -2,7 +2,7 @@
   "name": "vibes-diy",
   "displayName": "Vibes DIY",
   "description": "Agent that coordinates group plans and builds shared apps, acting securely on behalf of whoever asks.",
-  "version": "0.1.922",
+  "version": "0.1.923",
   "author": {
     "name": "VibesDIY",
     "email": "help@vibes.diy"
@@ -17,7 +17,7 @@
   ],
   "repository": "https://github.com/VibesDIY/claude-plugin",
   "metadata": {
-    "generatedFrom": "d50fb559cb60fe676ff51d91e463cecd5cca46dd",
-    "cliVersion": "14.3.632"
+    "generatedFrom": "687ea0899f72afc59562127135cf56ffa71533ef",
+    "cliVersion": "14.3.633"
   }
 }
